@@ -1,0 +1,25 @@
+{
+  "name": "Mancalan",
+  "short_name": "Mancalan",
+  "description": "Så frön, räkna och fånga – oware från Ghana och kalaha. Lär dig steg för steg och spela mot Kotten.",
+  "lang": "sv",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f1e2c6",
+  "theme_color": "#f1e2c6",
+  "icons": [
+    {
+      "src": "icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
