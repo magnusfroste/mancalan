@@ -1,10 +1,18 @@
 # Mancalan
 
-**Oware** från Ghana (abapa-regler) och **kalaha**, den variant med förråd som många i Sverige känner till —
-två såspel ur mancala-familjen, i serien *Världens spel* på skolappar.org. Lär dig steg för steg, spela mot
-Kotten (Snäll, Klurig, Mästare) eller två på samma skärm. Svenska, iPad först, fungerar offline.
+Oware är Ghanas nationalspel: så frön runt brädet, räkna rätt och fånga två eller tre. Lär dig spelet steg för steg, spela mot Kotten eller mot en kompis. Också kalaha. Svenska, för åk 1–9, fungerar offline.
 
-Adress när den publiceras: `https://mancalan.skolappar.org/` (canonical och og-taggar pekar dit).
+![Mancalan](https://www.skolappar.org/images/35a1e9a63202e474df41034de96818b2.png)
+
+**Spela:** https://mancalan.skolappar.org · **På Skolappar:** [skolappar.org/app/mancalan](https://www.skolappar.org/app/mancalan) · öppen källkod (MIT)
+
+## Läroplanen
+
+Mancalan är gjord efter svensk läroplan (Lgr22) men är ännu inte kopplad till ett visst centralt innehåll på Skolappar.
+
+## Om Skolappar
+
+Mancalan är en av apparna på [Skolappar](https://www.skolappar.org) – enkla pedagogiska appar som föräldrar bygger för att göra lärande tillgängligt för alla barn. Apparna följer svensk läroplan (Lgr22), är gratis att använda och är öppen källkod. Mancalan körs på [Shipholm](https://shipholm.com), som driftar appar på servrar i EU.
 
 ## Regler (så som appen spelar dem)
 
@@ -50,3 +58,13 @@ Inga beroenden, inget byggsteg, inga anrop utanför appen när den körs. Inga r
 Texten, reglerna och koden skrevs med AI när spelet byggdes och ligger färdiga i appen. Kotten är vanlig
 programkod i webbläsaren, inte en AI-tjänst. Inget skickas till någon AI när barnet spelar, inget barns data
 lämnar enheten och barnet kan därför aldrig få ett oväntat svar.
+
+## Bygg en egen app
+
+Koppla din AI-agent (Claude, ChatGPT, Cursor med flera) till `https://www.skolappar.org/mcp`. Agenten får byggguiden, färdiga startmallar, maskoten Kotten och kontrollerna, och den skickar in den färdiga appen för granskning.
+
+Appen kan publiceras var som helst med en publik https-adress. [Shipholm](https://shipholm.com) är gjort för det: agenten publicerar i ett steg, varje push till `main` blir en ny version och appen körs i Europa.
+
+## Licens
+
+Koden är öppen källkod under MIT-licensen – se [LICENSE](LICENSE).
